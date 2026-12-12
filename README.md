@@ -221,3 +221,9 @@ devices: [
 
 Early: used on three sites so far, all on Windows. macOS and Linux should work, but are untested -
 an issue on GitHub is welcome if they do not.
+
+## Documentation
+
+- [Command-line interface](docs/cli.md)
+- [Configuration reference](docs/configuration.md)
+- [Interfaces and API behavior](docs/api.md)

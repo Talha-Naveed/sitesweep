@@ -25,12 +25,18 @@ if (existsSync(target) && !force) {
 // In a terminal, readline needs `output` to echo what is typed - without it the answers are read
 // but never shown. The question goes through setPrompt so a backspace redraws it, not a bare "> ".
 const rl = createInterface({ input: process.stdin, output: process.stdout, terminal: process.stdin.isTTY })
+const pipedLines = process.stdin.isTTY ? null : readFileSync(0, 'utf8').split(/\r?\n/)
+let pipedIndex = 0
 const lines = rl[Symbol.asyncIterator]()
 async function ask(question, fallback = '') {
+  if (pipedLines) {
+    const value = String(pipedLines[pipedIndex++] ?? '').trim()
+    process.stdout.write(`${fallback ? `${question} (${fallback}): ` : `${question}: `}${value}\n`)
+    return value || fallback
+  }
   rl.setPrompt(fallback ? `${question} (${fallback}): ` : `${question}: `)
   rl.prompt()
   const { value, done } = await lines.next()
-  if (!process.stdin.isTTY) process.stdout.write(`${value ?? ''}\n`)
   const answer = done ? '' : String(value).trim()
   return answer || fallback
 }
