@@ -13,7 +13,7 @@ npx sitesweep --all
 The dashboard shows which pages have problems, what is wrong on each one, and which
 problems repeat across many pages - so one fix can solve dozens of pages at once.
 
-![The Issues view: each problem listed once, with how many pages it affects](https://raw.githubusercontent.com/bilaldev61/sitesweep/main/docs/dashboard-issues.png)
+![The Issues view: each problem listed once, with how many pages it affects](https://raw.githubusercontent.com/bilalraza61/sitesweep/main/docs/dashboard-issues.png)
 
 ## What it checks on every page
 
@@ -26,7 +26,7 @@ problems repeat across many pages - so one fix can solve dozens of pages at once
 - **Before / after** - pin a run, make your fixes, run again, and see exactly what improved or got
   worse, with the normal run-to-run noise filtered out
 
-![The Overview: Core Web Vitals and Lighthouse scores across every page](https://raw.githubusercontent.com/bilaldev61/sitesweep/main/docs/dashboard-overview.png)
+![The Overview: Core Web Vitals and Lighthouse scores across every page](https://raw.githubusercontent.com/bilalraza61/sitesweep/main/docs/dashboard-overview.png)
 
 Runs on your own machine with the Chrome you already have. No browser download, no account, and
 nothing is uploaded anywhere.

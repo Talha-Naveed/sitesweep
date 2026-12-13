@@ -35,11 +35,11 @@
   "author": "M Bilal Raza",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/bilaldev61/sitesweep.git"
+    "url": "git+https://github.com/bilalraza61/sitesweep.git"
   },
-  "homepage": "https://github.com/bilaldev61/sitesweep#readme",
+  "homepage": "https://github.com/bilalraza61/sitesweep#readme",
   "bugs": {
-    "url": "https://github.com/bilaldev61/sitesweep/issues"
+    "url": "https://github.com/bilalraza61/sitesweep/issues"
   },
   "keywords": [
     "core-web-vitals",
