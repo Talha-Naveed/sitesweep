@@ -34,7 +34,7 @@ Device flags are derived from `devices[].name` in the configuration. Built-in de
 
 `--limit=N` limits the run to the first `N` discovered pages. `--dry-run` prints the measurement plan without starting a run. `--open` opens the dashboard after a successful run.
 
-The run directory configured by `output.results` is replaced at the start of a run.
+Each run replaces the results in `output.results`. If a run measures no pages, the previous results are kept.
 
 ### `baseline`
 
